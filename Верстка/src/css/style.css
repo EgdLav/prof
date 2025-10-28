@@ -1,0 +1,956 @@
+:root {
+    --accent-900: #FFA228;
+    --accent-800: #FF6432;
+    --accent-700: #FF4E15;
+    --ink-500: #A3A3A3;
+    --ink-900: #210A01;
+    --text: #FFFFFF;
+    --background-1: #1E0C00;
+    --background-2: #1F0700;
+    --background-3: #170A00;
+    --background-4: #1E0D00;
+    --background-5: #0F0700;
+    --background-6: #170600;
+}
+
+@font-face {
+    font-family: "Muller-ExtraBold";
+    src: url("../fonts/Muller-ExtraBold.otf");
+}
+
+@font-face {
+    font-family: "Muller-Medium";
+    src: url("../fonts/Muller-Trial-Medium.otf");
+}
+
+body {
+    padding-top: 48px;
+    background: linear-gradient(-100deg, #1E0C00 0%, #1F0700 50%, #170A00 70%, #1E0D00 100%);
+    color: var(--text);
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all .6s ease-out;
+}
+
+.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.arial {
+    font-family: Arial;
+}
+
+.row {
+    display: flex;
+    justify-content: space-around;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+/*Начало блока Шапка*/
+.header {
+    display: flex;
+    padding: 0 130px;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.header__title {
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: Muller-ExtraBold;
+    font-size: 34px;
+}
+
+.header__nav ul {
+    display: flex;
+    gap: 80px;
+}
+
+.header__nav li {
+    font-size: 18px;
+    color: var(--ink-500);
+}
+
+.header__nav .active {
+    display: inline-block;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+
+.header__nav .active::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateY(7px);
+    border-radius: 9999px;
+}
+
+.header__buttons {
+    display: flex;
+    gap: 26px;
+}
+
+.header__login {
+    padding: 10px 56px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    border-radius: 22px;
+    font-family: Muller-Medium;
+    color: white;
+    font-size: 18px;
+    min-height: 40px;
+    min-width: 170px;
+}
+
+.header__shop {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    border-radius: 999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*Конец блока Шапка*/
+/*Начало блока Приветствие*/
+.welcome {
+    position: relative;
+    padding: 60px 130px;
+}
+.welcome .container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1500px;
+}
+
+.welcome__backdrop-text1 {
+    position: absolute;
+    top: 0;
+    left: 15%;
+    width: 500px;
+}
+
+.welcome__backdrop-text2 {
+    position: absolute;
+    top: -5%;
+    right: 10%;
+    width: 500px;
+}
+
+.welcome__left {
+    position: relative;
+}
+
+.welcome__vector1 {
+    max-height: 60px;
+    position: absolute;
+    right: -15%;
+    top: 4%;
+}
+
+.welcome__title {
+    font-size: 70px;
+    font-family: Muller-ExtraBold;
+}
+
+.welcome__title-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.welcome__title-1 {
+    font-size: 70px;
+    font-family: Muller-ExtraBold;
+}
+
+.welcome__title-2 {
+    font-size: 70px;
+    font-family: Muller-ExtraBold;
+}
+
+.welcome__title__img {
+    max-width: 46px;
+    margin-top: 20px
+}
+
+.welcome__text {
+    max-width: 420px;
+    color: var(--ink-500);
+    font-size: 20px;
+    margin-bottom: 23px;
+}
+
+.welcome__white {
+    font-size: 20px;
+    color: var(--text);
+}
+
+.welcome__label {
+    color: var(--ink-500);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.welcome__player {
+    max-width: 272px;
+    position: relative;
+    margin-bottom: 58px;
+}
+
+.welcome__player__img {
+    max-width: 272px;
+    border-radius: 23px;
+    box-shadow: 0 4px 29px -10px var(--accent-700);
+}
+
+.welcome__btn-play {
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    width: 81px;
+    height: 81px;
+    border-radius: 99999px;
+    position: absolute;
+    top: 28%;
+    left: 37%;
+}
+
+.welcome__btn-play::after {
+    content: "";
+    background: var(--background-3);
+    position: absolute;
+    z-index: 1;
+    top: 3%;
+    left: 3%;
+    width: 76px;
+    height: 76px;
+    border-radius: 99999px;
+}
+
+.triangle {
+    width: 23px;
+    height: 23px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    position: absolute;
+    top: 36%;
+    left: 39%;
+    z-index: 2;
+}
+
+.triangle:after {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: var(--background-3);
+    position: absolute;
+    z-index: 3;
+    top: 17%;
+    left: 12%;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.welcome__switch {
+    max-width: 390px;
+    height: 62px;
+    border-radius: 50px;
+    border: 2px solid var(--accent-800);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.welcome__switch label {
+    font-family: Muller-Medium;
+    font-size: 22px;
+    position: relative;
+    width: 100%;
+    text-align: center;
+    align-content: center;
+}
+
+.welcome__switch input[type=radio] {
+    display: none;
+}
+
+.welcome__switch input[type=radio] + label {
+
+}
+
+.welcome__switch input[type=radio]:checked + label::before {
+    content: "";
+    background: linear-gradient(to right, var(--accent-800), var(--accent-900));
+    position: absolute;
+    top: -15px;
+    left: -2px;
+    border-radius: 99999px;
+    z-index: -1;
+    width: 110%;
+    height: 60px;
+}
+
+
+.welcome__right {
+    position: relative;
+    box-shadow: 0 4px 33px 0 #FF4E154A;
+    border-radius: 24px;
+}
+
+.welcome__img {
+    max-width: 456px;
+    border-radius: 24px;
+    top: 61px;
+    right: 0px;
+}
+
+.welcome__pizza-small {
+    position: absolute;
+    width: 250px;
+    top: -20%;
+    right: -20%;
+}
+
+.welcome__fries-small {
+    z-index: 1;
+    position: absolute;
+    width: 250px;
+    bottom: -10%;
+    left: -30%;
+}
+/*Конец блока Приветствие*/
+/*Начало блока Меню*/
+.menu {
+    padding: 0 130px 130px 130px;
+    position: relative;
+}
+
+.menu h1 {
+    font-family: Muller-ExtraBold;
+    font-weight: 800;
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.menu__backdrop-text1 {
+    width: 467px;
+    position: absolute;
+    top: 11%;
+    left: 5%;
+}
+
+.menu__backdrop-text2 {
+    width: 467px;
+    position: absolute;
+    bottom: 25%;
+    left: 5%;
+}
+
+.menu__categories {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 111px;
+}
+
+.menu__categories p {
+    max-width: 230px;
+    height: 60px;
+    font-family: Muller-Medium;
+    font-weight: 500;
+    font-size: 20px;
+    border-radius: 100px;
+    background: var(--ink-900);
+    flex: 0 1 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 9px 40px 0 rgba(255, 100, 50, 0.06);
+}
+
+.menu__categories p.active {
+    background: linear-gradient(to right, var(--accent-800), var(--accent-900));
+}
+
+.menu__cards ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.menu__card {
+    height: 459px;
+    background: var(--ink-900);
+    border-radius: 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 1 300px;
+    padding: 27px;
+    gap: 20px;
+}
+
+.menu__card img {
+    width: 160px;
+    position: absolute;
+    top: -10%;
+    left: 24%;
+    filter: drop-shadow(0 0 25px rgba(255, 100, 50, 0.18));
+}
+
+.menu__card__title {
+    font-family: Muller-Medium;
+    font-weight: 500;
+    font-size: 25px;
+    margin-top: 100px;
+}
+
+.menu__card__text {
+    font-size: 14px;
+    color: var(--ink-500);
+}
+
+.menu__card__select input {
+    display: none;
+}
+
+.menu__card__select {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+
+}
+
+.menu__card__select label {
+    border-radius: 999px;
+    padding: 10px 10px 5px 10px;
+    border: 1px solid var(--ink-500);
+}
+
+.menu__card__select input:checked + label {
+    border: none;
+    background: linear-gradient(to right, var(--accent-800), var(--accent-900));
+}
+
+.menu__card__ingredients {
+    padding: 10px 50px;
+    border: 1px solid var(--accent-800);
+    border-radius: 83px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.menu__card > .row {
+    width: 100%;
+}
+
+.menu__card__price {
+    font-family: Muller-Medium;
+    font-weight: 500;
+    font-size: 25px;
+    position: relative;
+}
+
+.menu__card__currency {
+    font-size: 16px;
+    font-family: Arial;
+    font-weight: 600;
+    position: absolute;
+}
+
+.count-wrapper {
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.menu__card__count {
+    color: var(--ink-500);
+    font-size: 22px;
+    margin-top: 3px;
+}
+
+.btn-minus {
+    border-radius: 999px;
+    font-family: Arial;
+    font-size: 17px;
+    color: var(--ink-500);
+    border: 1px var(--ink-500) solid;
+    padding: 0px 12px 1px 12px;
+    text-align: center;
+}
+
+.btn-plus {
+    border-radius: 999px;
+    font-family: Arial;
+    font-size: 17px;
+    color: var(--text);
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    padding: 1px 12px 0px 12px;
+    text-align: center;
+}
+
+.menu__card__order {
+    padding: 10px 50px;
+    border: 1px solid var(--accent-800);
+    border-radius: 83px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    font-size: 17px;
+    font-family: Muller-Medium;
+    font-weight: 500;
+}
+
+.menu__banner-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0 100px 0;
+}
+
+.menu__banner {
+    background: url("/src/img/banner.jpg") no-repeat center;
+    background-size: cover;
+    height: 286px;
+    max-width: 1248px;
+    flex: 1 1 1248px;
+    overflow: hidden;
+    border-radius: 34px;
+}
+
+.menu__banner-dark {
+    width: 100%;
+    height: 100%;
+    backdrop-filter: brightness(0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner__title {
+    font-family: Muller-Medium;
+    font-size: 43px;
+    font-weight: 500;
+}
+/*Конец блока Меню*/
+/*Начало блока События*/
+.events {
+    position: relative;
+}
+
+.events .container {
+    max-width: 1250px;
+}
+
+.events__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.events__cards button {
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    font-family: Muller-Medium;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 83px;
+    border-radius: 32px;
+}
+
+.events__row {
+    gap: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.events__row2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.events__card {
+    flex: 0 1 400px;
+    border-radius: 30px;
+    position: relative;
+}
+
+.events__card h4 {
+    font-family: Muller-Medium;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    max-width: 170px;
+}
+
+.events__card2 {
+    flex: 0 1 600px;
+    border-radius: 30px;
+    position: relative;
+}
+
+.events__card2 h4 {
+    font-family: Muller-Medium;
+    font-size: 25px;
+    max-width: 150px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.events__card-dark {
+    backdrop-filter: brightness(0.5);
+    width: 100%;
+    height: 100%;
+    padding: 50px 80px 30px 25px;
+    border-radius: 30px;
+}
+
+.events__card.c1 {
+    background: url("/src/img/card1.jpg") center no-repeat;
+    background-size: cover;
+    flex: 0 1 360px;
+}
+
+.events__card.c2 {
+    background: url("/src/img/card2.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card.c3 {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    text-align: end;
+    justify-content: end;
+}
+
+.events__card.c3 p {
+    color: var(--ink-500);
+    font-size: 20px;
+}
+
+.events__card.c3 h2 {
+    font-family: Muller-ExtraBold;
+    font-size: 70px;
+    color: var(--text);
+}
+
+.events__card2.c4 {
+    background: url("/src/img/card4.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card2.c5 {
+    background: url("/src/img/card5.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card.c6 {
+    background: url("/src/img/card6.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card.c7 {
+    background: url("/src/img/card7.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card.c8 {
+    background: url("/src/img/card8.jpg") center no-repeat;
+    background-size: cover;
+}
+
+.events__card__egg {
+    max-width: 180px;
+    position: absolute;
+    bottom: -30%;
+    left: -30%;
+    z-index: 1;
+    filter: brightness(0.8) saturate(1.5) contrast(1.5);
+    transform: rotateZ(-23deg);
+}
+
+.events__card__taco {
+    max-width: 200px;
+    position: absolute;
+    right: -20%;
+    bottom: 10%;
+    z-index: 1;
+    filter: brightness(0.8) saturate(1.5) contrast(1.5);
+    transform: scaleX(-1);
+}
+
+.events__card__coffee {
+    max-width: 170px;
+    position: absolute;
+    bottom: -20%;
+    left: -20%;
+    z-index: 1;
+    filter: brightness(0.8) saturate(1.5) contrast(1.5);
+}
+
+.events__backdrop-text1 {
+    max-width: 485px;
+    position: absolute;
+    top: -15%;
+    left: 10%;
+}
+
+.events__backdrop-text2 {
+    max-width: 485px;
+    position: absolute;
+    bottom: -10%;
+    right: 0;
+}
+/*Конец блока События*/
+
+/*Начало блока О нас*/
+.about {
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    padding: 130px 130px 130px 100px;
+    position: relative;
+}
+
+.about__text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 490px;
+}
+
+.about__title {
+    font-family: Muller-ExtraBold;
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.about__text p {
+    font-size: 20px;
+    color: var(--ink-500);
+}
+
+.about__assorti {
+    display: flex;
+    position: relative;
+    margin-top: 50px;
+}
+
+.about__assorti img {
+    max-width: 143px;
+}
+
+.assorti__pizza2 {
+    position: absolute;
+    top: -20%;
+    left: 12%;
+    z-index: 1;
+}
+
+.assorti__pizza4 {
+    position: absolute;
+    top: -20%;
+    right: 27%;
+    z-index: 1;
+}
+.about__img {
+    background: url("/src/img/about_pizza.png") center no-repeat;
+    background-size: cover;
+    flex: 0 0 570px;
+    box-shadow: -15px 21px 68px 0 rgba(103, 25, 0, 0.23);
+    border-radius: 34px;
+    position: relative;
+    aspect-ratio: 1/1.1;
+}
+.about__img__pizza {
+    position: absolute;
+    top: -23%;
+    right: -18%;
+    max-width: 260px;
+}
+.about__img__fries {
+    position: absolute;
+    left: -22%;
+    bottom: -20%;
+    max-width: 240px;
+}
+
+.about__backdrop-text1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.about__backdrop-text2 {
+    position: absolute;
+    bottom: 10%;
+    right: 0;
+}
+.about__backdrop-arrow {
+    position: absolute;
+    max-width: 100px;
+    top:50%;
+    left: 40%;
+}
+/*Конец блока О нас*/
+
+/*Начало блока Подвал*/
+.footer {background: linear-gradient(-125deg, #170A00 0%, #170600 50%, #0F0700 70%, #170A00 100%);
+    padding: 70px 130px 65px 130px;
+    display: grid;
+    grid-template-areas:
+            "title nav nav nav empty"
+            "contacts contacts contacts contacts contacts";
+    grid-template-columns: repeat(5, 1fr);
+}
+.footer__title {
+    grid-area: title;
+    font-family: Muller-ExtraBold;
+    font-size: 30px;
+    font-weight: 800;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.footer nav {
+    grid-area: nav;
+    margin-bottom: 100px;
+}
+.footer nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+.footer__column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.footer__column a {
+    color: #515151;
+    font-size: 18px;
+}
+.footer__column a.column__main {
+    font-size: 20px;
+    color: var(--ink-500);
+}
+.footer__contacts {
+    grid-area: contacts;
+    display: flex;
+    justify-content: space-between;
+}
+.phone {
+    font-size: 20px;
+    background: linear-gradient(to right, var(--accent-900), var(--accent-800));
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.socials {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.socials img{
+    max-width: 24px;
+}
+/*Конец блока Подвал*/
+
+/*Начало блока Адаптация*/
+
+@media (max-width: 1470px) {
+    .about {
+        display: grid;
+        grid-template-areas:
+                "img"
+                "text";
+    }
+    .about__text {
+        grid-area: text;
+    }
+    .about__img{
+        grid-area: img;
+    }
+    .about__backdrop-arrow{
+        display: none;
+    }
+    .events__card__egg{
+        display: none;
+    }
+    .events__card__taco{
+        display: none;
+    }
+    .events__card__coffee{
+        display: none;
+    }
+}
+@media (max-width: 1300px) {
+    .events__row{
+        display: grid;
+        grid-template-areas:
+                "c1"
+    "c2"
+    "c3";
+        margin: 0 auto
+    }
+    .events__card {
+        max-width: 250px;
+    }
+    .events__row2{
+        display: grid;
+        grid-template-areas:
+                "c1"
+    "c2"
+    "c3";
+        margin: 0 auto
+    }
+    .events__card2 {
+        max-width: 250px;
+    }
+    .events__card.c1 {
+        grid-area: c2;
+    }
+    .events__card.c2 {
+        grid-area: c3;
+    }
+    .events__card.c3 {
+        grid-area: c1;
+    }
+    .events__card.c6 {
+        grid-area: c1;
+    }
+    .events__card.c7 {
+        grid-area: c2;
+    }
+    .events__card.c8 {
+        grid-area: c3;
+    }
+    .header__nav{
+        display: none;
+    }
+    .menu__cards ul{
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .menu__card {
+        flex: 0 0 300px;
+    }
+    .welcome__vector1{
+        display: none;
+    }
+}
+
+/*Конец блока Адаптация*/

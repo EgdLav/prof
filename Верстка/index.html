@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="src/css/nullstyle.css">
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+<header class="header">
+    <h2 class="header__title">pizzashop</h2>
+    <nav class="header__nav">
+        <ul>
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">About us</a></li>
+        </ul>
+    </nav>
+    <div class="header__buttons">
+        <button class="header__login">Log in</button>
+        <button class="header__shop"><img src="./src/img/bag.png" alt=""></button>
+    </div>
+
+</header>
+
+<section class="welcome">
+    <img src="src/img/backdrop-pizza.png" alt="" class="welcome__backdrop-text1">
+    <img src="src/img/backdrop-pizza.png" alt="" class="welcome__backdrop-text2">
+    <div class="container">
+        <div class="welcome__left">
+            <img src="src/img/Vector.png" alt="" class="welcome__vector1">
+            <h1 class="welcome__title">The Fastest</h1>
+            <div class="welcome__title-wrapper">
+                <h1 class="welcome__title-1">Pizza</h1>
+                <img src="/src/img/Lightning.png" alt="" class="welcome__title__img">
+                <h1 class="welcome__title-2">Delivery</h1>
+            </div>
+            <p class="welcome__text">We will deliver juicy pizza for your family in 30 minutes, if the courier is late -
+                <span class="welcome__white">pizza is free!</span></p>
+            <p class="welcome__label">Cooking process:</p>
+            <div class="welcome__player">
+                <img src="/src/img/player.jpg" alt="" class="welcome__player__img">
+                <div class="welcome__btn-play">
+                    <div class="triangle"></div>
+                </div>
+            </div>
+            <div class="welcome__switch">
+                <input name="welcome" id="order" type="radio" checked>
+                <label for="order" class="welcome__order">To order</label>
+                <input name="welcome" id="pizza-menu" type="radio">
+                <label for="pizza-menu" class="welcome__menu">Pizza-Menu</label>
+            </div>
+        </div>
+
+        <div class="welcome__right">
+            <img src="/src/img/welcome_pizza.png" alt="" class="welcome__img">
+            <img src="src/img/pizza.png" alt="" class="welcome__pizza-small">
+            <img src="src/img/fries.png" alt="" class="welcome__fries-small">
+        </div>
+    </div>
+
+</section>
+<section class="menu">
+    <div class="container">
+        <img src="src/img/Menu_text.png" alt="" class="menu__backdrop-text1">
+        <img src="src/img/Menu_text.png" alt="" class="menu__backdrop-text2">
+        <h1>Menu</h1>
+        <div class="menu__categories">
+            <p class="active">Show All</p>
+            <p>Meat</p>
+            <p>Vegetarian</p>
+            <p>Sea products</p>
+            <p>Mushroom</p>
+        </div>
+        <div class="menu__cards">
+            <ul>
+                <li class="menu__card">
+                    <img src="src/img/pizza1.png" alt="">
+                    <h3 class="menu__card__title">Italian</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small1" type="radio" name="size1">
+                        <label for="small1">22</label>
+                        <input id="medium1" type="radio" name="size1" checked>
+                        <label for="medium1">28</label>
+                        <input id="big1" type="radio" name="size1">
+                        <label for="big1">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">8,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza2.png" alt="">
+                    <h3 class="menu__card__title">Venecia</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small2" type="radio" name="size2">
+                        <label for="small2">22</label>
+                        <input id="medium2" type="radio" name="size2" checked>
+                        <label for="medium2">28</label>
+                        <input id="big2" type="radio" name="size2">
+                        <label for="big2">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">7,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza3.png" alt="">
+                    <h3 class="menu__card__title">Meat</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small3" type="radio" name="size3">
+                        <label for="small3">22</label>
+                        <input id="medium3" type="radio" name="size3" checked>
+                        <label for="medium3">28</label>
+                        <input id="big3" type="radio" name="size3">
+                        <label for="big3">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">9,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza4.png" alt="" style="width: 190px;left:18%;">
+                    <h3 class="menu__card__title">Cheese</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small4" type="radio" name="size4">
+                        <label for="small4">22</label>
+                        <input id="medium4" type="radio" name="size4" checked>
+                        <label for="medium4">28</label>
+                        <input id="big4" type="radio" name="size4">
+                        <label for="big4">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">8,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+            </ul>
+        </div>
+        <div class="menu__banner-wrapper">
+            <div class="menu__banner">
+                <div class="menu__banner-dark">
+                    <h2 class="banner__title">MOST POPULAR PIZZA</h2>
+                </div>
+            </div>
+        </div>
+        <div class="menu__cards">
+            <ul>
+                <li class="menu__card">
+                    <img src="src/img/pizza5.png" alt="">
+                    <h3 class="menu__card__title">Argentina</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small5" type="radio" name="size5">
+                        <label for="small5">22</label>
+                        <input id="medium5" type="radio" name="size5" checked>
+                        <label for="medium5">28</label>
+                        <input id="big5" type="radio" name="size5">
+                        <label for="big5">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">7,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza6.png" alt="">
+                    <h3 class="menu__card__title">Gribnaya</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small6" type="radio" name="size6">
+                        <label for="small6">22</label>
+                        <input id="medium6" type="radio" name="size6" checked>
+                        <label for="medium6">28</label>
+                        <input id="big6" type="radio" name="size6">
+                        <label for="big6">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">6,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza7.png" alt="">
+                    <h3 class="menu__card__title">Tomato</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small7" type=radio name="size7">
+                        <label for="small7">22</label>
+                        <input id="medium7" type="radio" name="size7" checked>
+                        <label for="medium7">28</label>
+                        <input id="big7" type="radio" name="size7">
+                        <label for="big7">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">7,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+                <li class="menu__card">
+                    <img src="src/img/pizza8.png" alt="">
+                    <h3 class="menu__card__title">Italian x2</h3>
+                    <p class="menu__card__text">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+                    <div class="menu__card__select">
+                        <input id="small8" type="radio" name="size8">
+                        <label for="small8">22</label>
+                        <input id="medium8" type="radio" name="size8" checked>
+                        <label for="medium8">28</label>
+                        <input id="big8" type="radio" name="size8">
+                        <label for="big8">33</label>
+                    </div>
+                    <button class="menu__card__ingredients"><span class="arial">+</span> Ingredients</button>
+                    <div class="row">
+                        <span class="menu__card__price">8,35<span class="menu__card__currency">$</span></span>
+                        <div class="count-wrapper">
+                            <button class="btn-minus">-</button>
+                            <span class="menu__card__count">1</span>
+                            <button class="btn-plus">+</button>
+                        </div>
+                    </div>
+                    <button class="menu__card__order">Order now</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+<section class="events">
+    <img src="src/img/Events.png" alt="" class="events__backdrop-text1">
+    <img src="src/img/Events.png" alt="" class="events__backdrop-text2">
+    <div class="container">
+        <div class="events__cards">
+            <div class="events__row">
+                <div class="events__card c1">
+                    <div class="events__card-dark">
+                        <h4>HOW WE COOKING</h4>
+                        <button>More</button>
+                    </div>
+                    <img src="/src/img/egg.png" alt="" class="events__card__egg">
+                </div>
+                <div class="events__card c2">
+                    <div class="events__card-dark">
+                        <h4>OUR BLOG</h4>
+                        <button>More</button>
+                    </div>
+                </div>
+                <div class="events__card c3">
+                    <h2>Events</h2>
+                    <p>There are regular events in our pizzeria that will allow you to eat delicious food for a lower
+                        price!</p>
+                </div>
+            </div>
+            <div class="events__row2">
+                <div class="events__card2 c4">
+                    <div class="events__card-dark">
+                        <h4>TWO PIZZA FOR 1 PRICE</h4>
+                        <button>More</button>
+                    </div>
+                </div>
+                <div class="events__card2 c5">
+                    <div class="events__card-dark">
+                        <h4>KITCHEN TOUR</h4>
+                        <button>More</button>
+                    </div>
+                    <img src="src/img/taco.png" alt="" class="events__card__taco">
+                </div>
+            </div>
+            <div class="events__row">
+                <div class="events__card c6">
+                    <div class="events__card-dark">
+                        <h4>FREE COFFEE FOR 3 PIZZA</h4>
+                        <button>More</button>
+                    </div>
+                    <img src="/src/img/coffee.png" alt="" class="events__card__coffee">
+                </div>
+                <div class="events__card c7">
+                    <div class="events__card-dark">
+                        <h4>OUR INSTAGRAM</h4>
+                        <button>More</button>
+                    </div>
+                </div>
+                <div class="events__card c8">
+                    <div class="events__card-dark">
+                        <h4>WHERE ARE YOU CHOOSE US?</h4>
+                        <button>More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <img src="/src/img/About2.png" alt="" class="about__backdrop-text1">
+    <img src="/src/img/About.png" alt="" class="about__backdrop-text2">
+    <img src="/src/img/Vector.png" alt="" class="about__backdrop-arrow">
+    <div class="about__text">
+        <h1 class="about__title">About us</h1>
+        <p>In just a couple of years, we have opened 6 outlets in different cities: Kazan, Chelyabinsk, Ufa, Samara,
+            Izhevsk, and in the future we plan to develop the network in other major cities of Russia.</p>
+        <div class="about__assorti">
+            <img src="/src/img/assorti_pizza1.png" alt="" class="assorti__pizza1">
+            <img src="/src/img/assorti_pizza2.png" alt="" class="assorti__pizza2">
+            <img src="/src/img/assorti_pizza3.png" alt="" class="assorti__pizza3">
+            <img src="/src/img/assorti_pizza4.png" alt="" class="assorti__pizza4">
+            <img src="/src/img/assorti_pizza5.png" alt="" class="assorti__pizza5">
+        </div>
+        <p>The kitchen of each point is at least: 400-500 sq. m. meters, hundreds of employees, smoothly performing work
+            in order to receive / prepare / form / deliver customer orders on time.</p>
+    </div>
+    <div class="about__img">
+        <img src="/src/img/pizza.png" alt="" class="about__img__pizza">
+        <img src="/src/img/fries.png" alt="" class="about__img__fries">
+    </div>
+</section>
+<footer class="footer">
+    <h3 class="footer__title">pizzashop</h3>
+    <nav>
+        <ul>
+            <li class="footer__column">
+                <a class="column__main" href="#">Home</a>
+                <a href="#">To order</a>
+                <a href="#">About us</a>
+                <a href="#">Events</a>
+                <a href="#">Menu</a>
+            </li>
+            <li class="footer__column">
+                <a class="column__main" href="#">Events</a>
+                <a href="#">3 Pizza 1 Free Coffee</a>
+                <a href="#">2 Pizza for 1 Price</a>
+                <a href="#">Kitchen Tour</a>
+            </li>
+            <li class="footer__column">
+                <a class="column__main" href="#">Menu</a>
+                <a href="#">Show all</a>
+                <a href="#">Seaproducts</a>
+                <a href="#">Vegan</a>
+                <a href="#">Meat</a>
+            </li>
+            <li class="footer__column">
+                <a class="column__main" href="#">About us</a>
+                <a href="#">Our History</a>
+                <a href="#">Why We?</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="footer__contacts">
+        <span class="phone"><span class="arial">+</span>7 <span class="arial">(</span>937<span class="arial">)</span> 333-55-33</span>
+        <div class="socials">
+            <img src="src/img/insta.png" alt="">
+            <img src="src/img/x.png" alt="">
+            <img src="src/img/facebook.png" alt="">
+        </div>
+    </div>
+</footer>
+</body>
+</html>
